@@ -15772,5 +15772,29 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "issue": 145,
+    "summary": "1 items (1 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "Future Commerce CEO on AI, Brands, Trust",
+        "tags": [
+          "#工具与运营",
+          "#Practical Ecommerce"
+        ],
+        "what": "Future Commerce CEO on AI, Brands, Trust Phillip Jackson says AI agents are surging, celebrity brands are fading, and niche sellers are winning. The post Future Commerce CEO on AI, Brands, Trust appeared first on Practical Ecommerce ",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "Practical Ecommerce | Fri, 27 Nov 2026 14:16:50 +0000",
+        "link": "https://www.practicalecommerce.com/future-commerce-ceo-on-ai-brands-trust",
+        "origin": "official",
+        "needs_review": false
+      }
+    ]
   }
 ]
