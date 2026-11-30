@@ -15796,5 +15796,45 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "issue": 146,
+    "summary": "2 items (1 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "Lessons from AI Shopping Thus Far",
+        "tags": [
+          "#工具与运营",
+          "#Practical Ecommerce"
+        ],
+        "what": "Lessons from AI Shopping Thus Far Ecommerce pros share learnings from AI-influenced demand, shelf space, retail media, affiliates, and more. The post Lessons from AI Shopping Thus Far appeared first on Practical Ecommerce ",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "Practical Ecommerce | Sun, 29 Nov 2026 10:00:30 +0000",
+        "link": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "流量与活动",
+        "title": "亚马逊考虑开放Meta Muse购物 查找排序、广告分配成焦点",
+        "tags": [
+          "#流量与活动",
+          "#DIGITIMES"
+        ],
+        "what": "亚马逊考虑开放Meta Muse购物 查找排序、广告分配成焦点 亚马逊考虑开放Meta Muse购物 查找排序、广告分配成焦点    DIGITIMES",
+        "impact": "涉及站内流量。",
+        "action": "关注后续。",
+        "source": "DIGITIMES (via Google News) | Sun, 29 Nov 2026 18:22:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON19SejY1VVpIRkRxVXBWWU9aNW9FZmtCYVR4cU1ybl9KYi1hNWRPNG5lVzd5MWYwMXYzR3ByRlp4aFM1SGVWV2lLRnlTS0kxaHJ0SFdUNDgwN1gxbGVMZURwWThvOS1yaE9GNWpsdkplYUUzWHYyTmJHY3lFSVZ1TWJORldybjN3QXBqSjJwMlVBazhXQkdIQmpvd00?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
