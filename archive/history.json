@@ -15836,5 +15836,141 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "issue": 147,
+    "summary": "8 items (7 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "mid",
+        "column": "流量与活动",
+        "title": "What’s new on Prime Video in December 2026, including the final season of ‘Maxton Hall’ and new holiday movie ‘The Man with the Bag’",
+        "tags": [
+          "#流量与活动",
+          "#About Amazon"
+        ],
+        "what": "What’s new on Prime Video in December 2026, including the final season of ‘Maxton Hall’ and new holiday movie ‘The Man with the Bag’ From Arnold Schwarzenegger’s holiday heist comedy to ‘The Devil’s Hour’ Season 3, here is everything coming to Prime Video in December",
+        "impact": "涉及站内流量。",
+        "action": "关注后续。",
+        "source": "About Amazon | Tue, 01 Dec 2026 10:32:00 GMT",
+        "link": "https://www.aboutamazon.com/news/entertainment/prime-video-december-films-shows-sports-2026?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "mid",
+        "column": "政策与费用",
+        "title": "亚马逊美国站2027年FBA费用调整公布 平均每件商品上调0.19美元",
+        "tags": [
+          "#政策与费用",
+          "#金融界"
+        ],
+        "what": "亚马逊美国站2027年FBA费用调整公布 平均每件商品上调0.19美元 亚马逊美国站2027年FBA费用调整公布 平均每件商品上调0.19美元    金融界",
+        "impact": "涉及平台费用。",
+        "action": "关注后续。",
+        "source": "金融界 (via Google News) | Tue, 01 Dec 2026 03:16:48 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zQ1pSN3l2V0EtWTkxTFM3NlM5Vlp2clBOLWhpOXFnTzhHdktwT2YwWVR0ZS1TSVJBaEUycUVQcTBFMWQwNnpCZUxKT21PTXVfZDYxSFlXX3BnQmh1dmkycnFoUmFEZw?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "The most-streamed artists, songs, and albums of 2026 on Amazon Music",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "The most-streamed artists, songs, and albums of 2026 on Amazon Music You can also see your top artists, songs, albums, podcasts, audiobooks, and more with your personalized 2026 Delivered recap",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Tue, 01 Dec 2026 05:00:07 GMT",
+        "link": "https://www.aboutamazon.com/news/entertainment/amazon-music-most-streamed-2026?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Launch in under a minute, scale to millions with AWS Amplify",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Launch in under a minute, scale to millions with AWS Amplify The new AWS Amplify puts everything an app needs in one place and runs on the same AWS infrastructure trusted by the largest enterprises, so there's no ceiling when an app takes off",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Tue, 01 Dec 2026 03:30:12 GMT",
+        "link": "https://www.aboutamazon.com/news/aws/what-is-aws-amplify?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Project C2: new AWS technique spots the rare bugs the most advanced models miss New technique developed by AWS pairs AI with the logical precision of math to catch one-in-a-million bugs",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Tue, 01 Dec 2026 03:30:11 GMT",
+        "link": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon in the community: Service, community, and commitment at HQ2",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon in the community: Service, community, and commitment at HQ2 Learn how we invest in the community, help power the local economy, and support our employees in the National Capital Region",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Mon, 30 Nov 2026 23:22:00 GMT",
+        "link": "https://www.aboutamazon.com/news/community/amazon-arlington-virginia-news?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business The same simple, reliable Wi-Fi that tens of millions of people use at home is now built for enterprise—and it’s already keeping thousands of robots connected inside Amazon fulfillment centers",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Mon, 30 Nov 2026 14:00:01 GMT",
+        "link": "https://www.aboutamazon.com/news/devices/eero-enterprise-wifi-business?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "How Amazon is preparing for the energy needs of the future",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "How Amazon is preparing for the energy needs of the future Learn how we're supporting the transition to carbon-free energy and powering our business with sustainability in mind",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Mon, 30 Nov 2026 13:34:00 GMT",
+        "link": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      }
+    ]
   }
 ]
