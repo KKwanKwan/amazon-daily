@@ -15972,5 +15972,141 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "issue": 148,
+    "summary": "8 items (7 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "mid",
+        "column": "政策与费用",
+        "title": "亚马逊美国站2027年FBA费用调整公布 平均每件商品上调0.19美元",
+        "tags": [
+          "#政策与费用",
+          "#金融界"
+        ],
+        "what": "亚马逊美国站2027年FBA费用调整公布 平均每件商品上调0.19美元 亚马逊美国站2027年FBA费用调整公布 平均每件商品上调0.19美元    金融界",
+        "impact": "涉及平台费用。",
+        "action": "关注后续。",
+        "source": "金融界 (via Google News) | Tue, 01 Dec 2026 03:16:48 GMT",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WRXlnb24wcUU1aERJaktzcW56TDVseUlpOTg3NS1iSXY4RVZnOFloMXVtbF9UYmFfTm5CdVJqMTdIak5VaWthZ25vQ2xKUUx3RU56akJaTFBIVjZVeEN0LVFmbGNzWk9YemFvcmlwYXJCR0xR?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon's water conservation and replenishment efforts around the world",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon's water conservation and replenishment efforts around the world Get the latest updates on how we’re reducing our water footprint and investing in innovations to address water scarcity",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Wed, 02 Dec 2026 15:30:00 GMT",
+        "link": "https://www.aboutamazon.com/news/sustainability/amazon-water-conservation-replenishment-sustainability?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "New Kindle Scribe update adds easier navigation, voice search, and annotation upgrades",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "New Kindle Scribe update adds easier navigation, voice search, and annotation upgrades Kindle Scribe just got even better, with all-new features including a redesigned navigation sidebar, voice transcription, and upgrades to note taking and PDF annotations",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Wed, 02 Dec 2026 14:00:23 GMT",
+        "link": "https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Meet the small business sellers behind some of this season’s most unique stocking stuffers",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Meet the small business sellers behind some of this season’s most unique stocking stuffers From hand-blended Ethiopian spices to bilingual baby books, these founders turned personal passions into thriving businesses",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Wed, 02 Dec 2026 14:00:13 GMT",
+        "link": "https://www.aboutamazon.com/news/retail/small-business-stocking-stuffers-amazon?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon launches Discovery Labs to find new materials faster",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon launches Discovery Labs to find new materials faster The new scientific initiative will help Amazon find better coolants, lower-emission fuels, and recyclable packaging, and give other companies a way to speed up their own research",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Tue, 01 Dec 2026 22:29:41 GMT",
+        "link": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026 Get the latest updates on how Amazon supports small businesses, creates jobs, sets up sustainability initiatives, and develops educational programs near AWS data centers",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Tue, 01 Dec 2026 18:43:00 GMT",
+        "link": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Introducing Amazon Ergo",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Introducing Amazon Ergo A fast, cost-effective frontier open-weights model for software engineering and agentic workflows",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Tue, 01 Dec 2026 17:45:05 GMT",
+        "link": "https://www.aboutamazon.com/amazon-ergo?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Find and Manage Ecommerce 404 Pages",
+        "tags": [
+          "#headline",
+          "#Practical Ecommerce"
+        ],
+        "what": "Find and Manage Ecommerce 404 Pages Product pages cause the most 404 errors on ecommerce sites due to out-of-stocks. The post Find and Manage Ecommerce 404 Pages appeared first on Practical Ecommerce ",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "Practical Ecommerce | Wed, 02 Dec 2026 11:49:46 +0000",
+        "link": "https://www.practicalecommerce.com/find-and-manage-ecommerce-404-pages",
+        "origin": "official",
+        "needs_review": false
+      }
+    ]
   }
 ]
