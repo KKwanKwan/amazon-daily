@@ -16516,5 +16516,141 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "issue": 152,
+    "summary": "8 items (5 official), 2 high",
+    "alert": "Check high-impact items.",
+    "items": [
+      {
+        "level": "high",
+        "column": "headline",
+        "title": "亚马逊11月政策汇总，多项新规已生效！",
+        "tags": [
+          "#headline",
+          "#雨果跨境"
+        ],
+        "what": "亚马逊11月政策汇总，多项新规已生效！ 亚马逊11月政策汇总，多项新规已生效！    雨果跨境",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "雨果跨境 (via Google News) | Fri, 04 Dec 2026 09:51:13 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBORjdyNUZDZjZZV2xjZk9UT1NqTjcwTTZZeGZnR0hjbURoNmVZQktXYnQ5YzJOVFpzTGdST21KWEp2V3VzcUFmYlhCX1g?oc=5",
+        "origin": "google",
+        "needs_review": true
+      },
+      {
+        "level": "high",
+        "column": "政策与费用",
+        "title": "必看！亚马逊欧洲站多节点费用调整，附生效时间线",
+        "tags": [
+          "#政策与费用",
+          "#雨果跨境"
+        ],
+        "what": "必看！亚马逊欧洲站多节点费用调整，附生效时间线 必看！亚马逊欧洲站多节点费用调整，附生效时间线    雨果跨境",
+        "impact": "涉及平台费用。",
+        "action": "关注后续。",
+        "source": "雨果跨境 (via Google News) | Fri, 04 Dec 2026 10:04:50 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hMVJpR2Z6N1V0WFhSaHIzcHJiQUJySGl2ek1DUXJzXy1CbTZhX0w3bnlGM1BOYTRUZUJUSzVmU21nLTA5OUxiRmVlNEc?oc=5",
+        "origin": "google",
+        "needs_review": true
+      },
+      {
+        "level": "mid",
+        "column": "政策与费用",
+        "title": "亚马逊阿联酋站12月1日调费：佣金与FBA配送费实操核算指南",
+        "tags": [
+          "#政策与费用",
+          "#雨果跨境"
+        ],
+        "what": "亚马逊阿联酋站12月1日调费：佣金与FBA配送费实操核算指南 亚马逊阿联酋站12月1日调费：佣金与FBA配送费实操核算指南    雨果跨境",
+        "impact": "涉及平台费用。",
+        "action": "关注后续。",
+        "source": "雨果跨境 (via Google News) | Fri, 04 Dec 2026 08:51:16 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aenRvcllYemtkX3VmZGxTcEppeG9ERFdXMkJnbTI5bEdQUHMzenJ6dmZsNG9wWnVtaXBOVW5IYjZ4bUVzaFo4Ry1TQmY?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026 Get the latest updates on how Amazon supports small businesses, creates jobs, sets up sustainability initiatives, and develops educational programs near AWS data centers",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Fri, 04 Dec 2026 19:56:00 GMT",
+        "link": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon's water conservation and replenishment efforts around the world",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon's water conservation and replenishment efforts around the world Get the latest updates on how we’re reducing our water footprint and investing in innovations to address water scarcity",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Fri, 04 Dec 2026 14:45:00 GMT",
+        "link": "https://www.aboutamazon.com/news/sustainability/amazon-water-conservation-replenishment-sustainability?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "The ‘closed-loop cooling’ myth: What the label gets wrong about data center water use",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "The ‘closed-loop cooling’ myth: What the label gets wrong about data center water use ‘Closed-loop’ systems recirculate coolant to cool chips, but the label doesn‘t actually measure water use. Amazon data centers are seven times more water-efficient than the industry average",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Fri, 04 Dec 2026 14:00:09 GMT",
+        "link": "https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "How Amazon cools data centers without water 90% of the year",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "How Amazon cools data centers without water 90% of the year Here’s how Amazon’s cooling technologies are tailored for local conditions to use less water and energy in the communities we serve",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Fri, 04 Dec 2026 14:00:05 GMT",
+        "link": "https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Marketer Climbs Off the Corporate Ladder",
+        "tags": [
+          "#headline",
+          "#Practical Ecommerce"
+        ],
+        "what": "Marketer Climbs Off the Corporate Ladder Kevin Dahlstrom, a C-suite executive turned rock climber, says time, not money, is the whole ballgame. The post Marketer Climbs Off the Corporate Ladder appeared first on Practical Ecommerce ",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "Practical Ecommerce | Fri, 04 Dec 2026 14:49:24 +0000",
+        "link": "https://www.practicalecommerce.com/marketer-climbs-off-the-corporate-ladder",
+        "origin": "official",
+        "needs_review": false
+      }
+    ]
   }
 ]
