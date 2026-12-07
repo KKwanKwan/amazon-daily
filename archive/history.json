@@ -16652,5 +16652,29 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "issue": 153,
+    "summary": "1 items (1 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "AI Agents Blur Ecommerce Authorization",
+        "tags": [
+          "#工具与运营",
+          "#Practical Ecommerce"
+        ],
+        "what": "AI Agents Blur Ecommerce Authorization With agentic commerce, authentication is not the same as authorization. The post AI Agents Blur Ecommerce Authorization appeared first on Practical Ecommerce ",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "Practical Ecommerce | Sun, 06 Dec 2026 12:51:43 +0000",
+        "link": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
+        "origin": "official",
+        "needs_review": false
+      }
+    ]
   }
 ]
