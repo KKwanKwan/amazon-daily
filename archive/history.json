@@ -16852,5 +16852,93 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "issue": 156,
+    "summary": "5 items (3 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "How to Partner with YouTube Creators",
+        "tags": [
+          "#headline",
+          "#Practical Ecommerce"
+        ],
+        "what": "How to Partner with YouTube Creators Advertisers can feature their brands and products on targeted channels with strong engagement. The post How to Partner with YouTube Creators appeared first on Practical Ecommerce ",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "Practical Ecommerce | Wed, 09 Dec 2026 14:46:56 +0000",
+        "link": "https://www.practicalecommerce.com/how-to-partner-with-youtube-creators",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "流量与活动",
+        "title": "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
+        "tags": [
+          "#流量与活动",
+          "#About Amazon"
+        ],
+        "what": "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon The deal with the top streamer spans Twitch, Wondery, Prime Video, and Amazon MGM Studios, from livestreamed events to original series",
+        "impact": "涉及站内流量。",
+        "action": "关注后续。",
+        "source": "About Amazon | Tue, 08 Dec 2026 14:44:38 GMT",
+        "link": "https://www.aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "New Ecommerce Tools: December 8, 2026",
+        "tags": [
+          "#工具与运营",
+          "#Practical Ecommerce"
+        ],
+        "what": "New Ecommerce Tools: December 8, 2026 New services this week include live shopping ads, AI search insights, website design agents, shipping and returns protection, sign-in forms, personalized storefronts, product catalog data, Salesforce ",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "Practical Ecommerce | Tue, 08 Dec 2026 14:56:48 +0000",
+        "link": "https://www.practicalecommerce.com/new-ecommerce-tools-december-8-2026",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "政策与费用",
+        "title": "亚马逊、速卖通、TikTok集体降佣金，卖家的好日子来了",
+        "tags": [
+          "#政策与费用",
+          "#电商派"
+        ],
+        "what": "亚马逊、速卖通、TikTok集体降佣金，卖家的好日子来了 亚马逊、速卖通、TikTok集体降佣金，卖家的好日子来了    电商派",
+        "impact": "涉及平台费用。",
+        "action": "关注后续。",
+        "source": "电商派 (via Google News) | Wed, 09 Dec 2026 11:36:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xMjUySXQ2Y0s5X2pHam5GVDdINXMxRGJZTzNZcUFPWlpQUjhDU201ZDRCQU1wMnctdERtVEQteERuVXFjMkN4YVJVNVlZMGJBdWpkeFZEdlIya2tBeFR4Rg?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "流量与活动",
+        "title": "选品先问ChatGPT与Gemini，AI导购争夺搜索入口，亚马逊800亿美元电商广告创收生变？",
+        "tags": [
+          "#流量与活动",
+          "#白鲸出海"
+        ],
+        "what": "选品先问ChatGPT与Gemini，AI导购争夺搜索入口，亚马逊800亿美元电商广告创收生变？ 选品先问ChatGPT与Gemini，AI导购争夺搜索入口，亚马逊800亿美元电商广告创收生变？    白鲸出海",
+        "impact": "涉及站内流量。",
+        "action": "关注后续。",
+        "source": "白鲸出海 (via Google News) | Wed, 09 Dec 2026 02:32:10 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JUzNZeE4wRVR6WTFfaDhva0I2cVNIaVgzSjNBSTZOX3JwM0lEeFZvZFJLbG5CcmlCTmtyNWwyVHJ6cXBWd19NZ0ZSUnc?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
