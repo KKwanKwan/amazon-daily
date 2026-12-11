@@ -16940,5 +16940,109 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "issue": 157,
+    "summary": "6 items (4 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon’s 2027 reading predictions: 6 trends that may shape the year in books",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon’s 2027 reading predictions: 6 trends that may shape the year in books From record-breaking reading habits to the darker side of romance, insights from Amazon Editors, Kindle, and Audible reveal how reading culture is evolving",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Thu, 10 Dec 2026 15:59:00 GMT",
+        "link": "https://www.aboutamazon.com/news/books-and-authors/amazon-2027-book-trends?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches The agreement adds reusable, heavy-lift capacity to help Amazon Leo deploy future generations of its satellite network",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Thu, 10 Dec 2026 15:00:31 GMT",
+        "link": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "How to Partner with YouTube Creators",
+        "tags": [
+          "#headline",
+          "#Practical Ecommerce"
+        ],
+        "what": "How to Partner with YouTube Creators Advertisers can feature their brands and products on targeted channels with strong engagement. The post How to Partner with YouTube Creators appeared first on Practical Ecommerce ",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "Practical Ecommerce | Wed, 09 Dec 2026 14:46:56 +0000",
+        "link": "https://www.practicalecommerce.com/how-to-partner-with-youtube-creators",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "Email Marketing Faces an AI Gatekeeper",
+        "tags": [
+          "#工具与运营",
+          "#Practical Ecommerce"
+        ],
+        "what": "Email Marketing Faces an AI Gatekeeper An agent such as Gmail's AI Inbox can read, interpret, and act on a message for shoppers without ever showing it to them. The post Email Marketing Faces an AI Gatekeeper appeared first on Practical Ec",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "Practical Ecommerce | Thu, 10 Dec 2026 13:31:45 +0000",
+        "link": "https://www.practicalecommerce.com/email-marketing-faces-an-ai-gatekeeper",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "物流与供应链",
+        "title": "2027 亚马逊美国运费涨价：1 月 5 日 Amazon Shipping 及附加费同步上调",
+        "tags": [
+          "#物流与供应链",
+          "#全球定制网"
+        ],
+        "what": "2027 亚马逊美国运费涨价：1 月 5 日 Amazon Shipping 及附加费同步上调 2027 亚马逊美国运费涨价：1 月 5 日 Amazon Shipping 及附加费同步上调    全球定制网",
+        "impact": "涉及跨境物流/关税。",
+        "action": "关注后续。",
+        "source": "全球定制网 (via Google News) | Fri, 11 Dec 2026 03:40:20 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EUmZhN1U1cm1qd3BfRW15NTVGcWZ5VEZzWF9YaU5VMlh0Wl9aY1hMZzZscV9HZUpLWlA1bW96SVRNR2VZMEVYdjFSaUNDZw?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "亚马逊如何搭建一支AI运营团队？从岗位分工到实战落地",
+        "tags": [
+          "#工具与运营",
+          "#微博"
+        ],
+        "what": "亚马逊如何搭建一支AI运营团队？从岗位分工到实战落地 亚马逊如何搭建一支AI运营团队？从岗位分工到实战落地    微博",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "微博 (via Google News) | Thu, 10 Dec 2026 10:12:41 GMT",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ2Fnd0JHc3lCOXlSSTNHY0VUTXhtdHdDTWJqRTVWa0RVRUhSZk5SS3Z2aWtzd3lQc2Y4cGhadHU2c1gyTzhhaVprVmxjVEZOSmd6WS11Yml3SjExOUFqeXZwcDFtVktLVWxQZ0lhUk5IYi1oQnliUng3YmZHaDNNOTBxTGc?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
