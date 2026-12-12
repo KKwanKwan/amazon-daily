@@ -17044,5 +17044,109 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "issue": 158,
+    "summary": "6 items (4 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon’s 2027 reading predictions: 6 trends that may shape the year in books",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon’s 2027 reading predictions: 6 trends that may shape the year in books From record-breaking reading habits to the darker side of romance, insights from Amazon Editors, Kindle, and Audible reveal how reading culture is evolving",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Thu, 10 Dec 2026 15:59:00 GMT",
+        "link": "https://www.aboutamazon.com/news/books-and-authors/amazon-2027-book-trends?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches The agreement adds reusable, heavy-lift capacity to help Amazon Leo deploy future generations of its satellite network",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Thu, 10 Dec 2026 15:00:31 GMT",
+        "link": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Noah Kagan’s Toughest Year",
+        "tags": [
+          "#headline",
+          "#Practical Ecommerce"
+        ],
+        "what": "Noah Kagan’s Toughest Year AppSumo's founder has had to rethink almost everything about the discount software site, from staffing to sales. The post Noah Kagan’s Toughest Year appeared first on Practical Ecommerce ",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "Practical Ecommerce | Fri, 11 Dec 2026 16:53:44 +0000",
+        "link": "https://www.practicalecommerce.com/noah-kagans-toughest-year",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "欧盟拟对跨境进口商品按申报项收市场监管费",
+        "tags": [
+          "#headline",
+          "#全球定制网"
+        ],
+        "what": "欧盟拟对跨境进口商品按申报项收市场监管费 欧盟拟对跨境进口商品按申报项收市场监管费    全球定制网",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "全球定制网 (via Google News) | Fri, 11 Dec 2026 21:47:36 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PVXFPcjNWa0Y2N3UwM1k2WVJQWldDRmctVzVjQWpZWkdKZ2RWRWdGQ0toVzMzRk9HQzdvT2F5c1c5NGRsTmtXREQ1R21mRUE?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "Email Marketing Faces an AI Gatekeeper",
+        "tags": [
+          "#工具与运营",
+          "#Practical Ecommerce"
+        ],
+        "what": "Email Marketing Faces an AI Gatekeeper An agent such as Gmail's AI Inbox can read, interpret, and act on a message for shoppers without ever showing it to them. The post Email Marketing Faces an AI Gatekeeper appeared first on Practical Ec",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "Practical Ecommerce | Thu, 10 Dec 2026 13:31:45 +0000",
+        "link": "https://www.practicalecommerce.com/email-marketing-faces-an-ai-gatekeeper",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "物流与供应链",
+        "title": "2027 亚马逊美国运费涨价：1 月 5 日 Amazon Shipping 及附加费同步上调",
+        "tags": [
+          "#物流与供应链",
+          "#全球定制网"
+        ],
+        "what": "2027 亚马逊美国运费涨价：1 月 5 日 Amazon Shipping 及附加费同步上调 2027 亚马逊美国运费涨价：1 月 5 日 Amazon Shipping 及附加费同步上调    全球定制网",
+        "impact": "涉及跨境物流/关税。",
+        "action": "关注后续。",
+        "source": "全球定制网 (via Google News) | Fri, 11 Dec 2026 03:40:20 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EUmZhN1U1cm1qd3BfRW15NTVGcWZ5VEZzWF9YaU5VMlh0Wl9aY1hMZzZscV9HZUpLWlA1bW96SVRNR2VZMEVYdjFSaUNDZw?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
