@@ -17148,5 +17148,29 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "issue": 159,
+    "summary": "1 items (0 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "欧盟拟按申报项征跨境电商市场监管费",
+        "tags": [
+          "#headline",
+          "#全球定制网"
+        ],
+        "what": "欧盟拟按申报项征跨境电商市场监管费 欧盟拟按申报项征跨境电商市场监管费    全球定制网",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "全球定制网 (via Google News) | Sat, 12 Dec 2026 12:46:50 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1N0FBdGJjSVFjenpoUUdFc3hJSl84ZTNDdkVEUGgwRDNVMmFNWGRaVmhLanF1ZHpRZ1UtZVBGYndLemRINjB3Ti1RZENubTQ?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
