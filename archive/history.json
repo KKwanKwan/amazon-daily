@@ -17172,5 +17172,77 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "issue": 160,
+    "summary": "4 items (1 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "欧盟加收电商税，大批卖家逃离欧洲",
+        "tags": [
+          "#headline",
+          "#电商派"
+        ],
+        "what": "欧盟加收电商税，大批卖家逃离欧洲 欧盟加收电商税，大批卖家逃离欧洲    电商派",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "电商派 (via Google News) | Mon, 14 Dec 2026 03:07:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15bGdvMkVSR1RvYms1ODJBbERuWmVBaGgwVlpTdkJOaDYwQTk1RG43Zm96VHJaYnJZOXdtLVFSVEJ3ZExOdm5LdTBWUXM0QklvZlZYajNDOVBvVXUxWmZtVQ?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "欧盟拟按海关申报项对进口商品征收跨境电商监管费",
+        "tags": [
+          "#headline",
+          "#全球定制网"
+        ],
+        "what": "欧盟拟按海关申报项对进口商品征收跨境电商监管费 欧盟拟按海关申报项对进口商品征收跨境电商监管费    全球定制网",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "全球定制网 (via Google News) | Sun, 13 Dec 2026 15:13:58 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RYlBya2ZZRHU1OEtnMkg2cW9aZFdta3hwNXlZQWtLNjVQRV9JNDhxdTBGbkt3UFl5Vmt6WUtqQ2JjOWt4NFhkOXRJdmdsUE0?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "欧盟拟按申报项征跨境电商市场监管费",
+        "tags": [
+          "#headline",
+          "#全球定制网"
+        ],
+        "what": "欧盟拟按申报项征跨境电商市场监管费 欧盟拟按申报项征跨境电商市场监管费    全球定制网",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "全球定制网 (via Google News) | Sat, 12 Dec 2026 12:46:50 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1N0FBdGJjSVFjenpoUUdFc3hJSl84ZTNDdkVEUGgwRDNVMmFNWGRaVmhLanF1ZHpRZ1UtZVBGYndLemRINjB3Ti1RZENubTQ?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "流量与活动",
+        "title": "Ecommerce’s Bot Traffic Dilemma",
+        "tags": [
+          "#流量与活动",
+          "#Practical Ecommerce"
+        ],
+        "what": "Ecommerce’s Bot Traffic Dilemma As more shoppers use AI agents, merchants will need to distinguish between good and bad bots — sales opportunities versus threats. The post Ecommerce’s Bot Traffic Dilemma appeared first on Practical ",
+        "impact": "涉及站内流量。",
+        "action": "关注后续。",
+        "source": "Practical Ecommerce | Sun, 13 Dec 2026 13:59:16 +0000",
+        "link": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
+        "origin": "official",
+        "needs_review": false
+      }
+    ]
   }
 ]
