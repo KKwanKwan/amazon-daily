@@ -17924,5 +17924,93 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "issue": 166,
+    "summary": "5 items (2 official), 1 high",
+    "alert": "Check high-impact items.",
+    "items": [
+      {
+        "level": "high",
+        "column": "headline",
+        "title": "欧盟印度自贸协定签署 预计2027年中生效",
+        "tags": [
+          "#headline",
+          "#全球定制网"
+        ],
+        "what": "欧盟印度自贸协定签署 预计2027年中生效 欧盟印度自贸协定签署 预计2027年中生效    全球定制网",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "全球定制网 (via Google News) | Fri, 18 Dec 2026 18:43:32 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUOFJ4WS1DcTIwUTB5YVgwOVAtc2F5MXJ6NnMwM2FuV0hIVUtaZGg2UmFpaVB0MjN6VnZ3aURObng4UFFsa2g5TWRLRUZIWkU?oc=5",
+        "origin": "google",
+        "needs_review": true
+      },
+      {
+        "level": "mid",
+        "column": "流量与活动",
+        "title": "Watch the teaser trailer for romantic comedy 'Blame it on Rome,' coming to Prime Video February 26",
+        "tags": [
+          "#流量与活动",
+          "#About Amazon"
+        ],
+        "what": "Watch the teaser trailer for romantic comedy 'Blame it on Rome,' coming to Prime Video February 26 Gabrielle Union stars opposite Michele Morrone as an art executive whose vacation takes an unexpected turn",
+        "impact": "涉及站内流量。",
+        "action": "关注后续。",
+        "source": "About Amazon | Fri, 18 Dec 2026 13:55:18 GMT",
+        "link": "https://www.aboutamazon.com/news/entertainment/blame-it-on-rome-prime-video?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "mid",
+        "column": "政策与费用",
+        "title": "亚马逊FBA入仓延长至45天，国际多目的地货件迎来新宽限",
+        "tags": [
+          "#政策与费用",
+          "#雨果跨境"
+        ],
+        "what": "亚马逊FBA入仓延长至45天，国际多目的地货件迎来新宽限 亚马逊FBA入仓延长至45天，国际多目的地货件迎来新宽限    雨果跨境",
+        "impact": "涉及平台费用。",
+        "action": "关注后续。",
+        "source": "雨果跨境 (via Google News) | Fri, 18 Dec 2026 09:48:33 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNazNmaGdYdnRubnBqV0lLX182RzZmUUtGNjlYSG5vTXBMMGx3WVpJd3VVSVl2RUxXVUZ5dGpGdXp4enhMRmY4MkdoU20?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon and Zipline sign agreement to bring Amazon’s ultrafast delivery to more customers",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon and Zipline sign agreement to bring Amazon’s ultrafast delivery to more customers Zipline will enable drone delivery from smaller Amazon Now quick commerce sites, complementing Prime Air drone delivery from Amazon’s larger fulfillment sites",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Fri, 18 Dec 2026 17:03:08 GMT",
+        "link": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "在欧洲，亚马逊开始学习拼多多",
+        "tags": [
+          "#headline",
+          "#潮起网"
+        ],
+        "what": "在欧洲，亚马逊开始学习拼多多 在欧洲，亚马逊开始学习拼多多    潮起网",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "潮起网 (via Google News) | Sat, 19 Dec 2026 10:30:39 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uaE9BaXQwalNiby1TQ3ZhU09tVHV5ZE0tM24tcC1LYnBieFRWZ1YzRktRNVpUTG8xbkh4Q3NDaWI2QW1LanU1bnQ3alZUNXVKdXdRb3c2LUVNTEpnWDJxT1d3aw?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
