@@ -18012,5 +18012,61 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "issue": 167,
+    "summary": "3 items (1 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Recover Revenue from Christmas Returns",
+        "tags": [
+          "#headline",
+          "#Practical Ecommerce"
+        ],
+        "what": "Recover Revenue from Christmas Returns Applying basic unit economics to returned stock turns a drain into a reliable source of cash. The post Recover Revenue from Christmas Returns appeared first on Practical Ecommerce ",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "Practical Ecommerce | Sun, 20 Dec 2026 14:03:51 +0000",
+        "link": "https://www.practicalecommerce.com/recover-revenue-from-christmas-returns",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "在欧洲，亚马逊开始学习拼多多",
+        "tags": [
+          "#headline",
+          "#潮起网"
+        ],
+        "what": "在欧洲，亚马逊开始学习拼多多 在欧洲，亚马逊开始学习拼多多    潮起网",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "潮起网 (via Google News) | Sat, 19 Dec 2026 10:30:39 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uaE9BaXQwalNiby1TQ3ZhU09tVHV5ZE0tM24tcC1LYnBieFRWZ1YzRktRNVpUTG8xbkh4Q3NDaWI2QW1LanU1bnQ3alZUNXVKdXdRb3c2LUVNTEpnWDJxT1d3aw?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "2027“出海”：如何成为全球消费者真正认可的品牌？",
+        "tags": [
+          "#headline",
+          "#白鲸出海"
+        ],
+        "what": "2027“出海”：如何成为全球消费者真正认可的品牌？ 2027“出海”：如何成为全球消费者真正认可的品牌？    白鲸出海",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "白鲸出海 (via Google News) | Sun, 20 Dec 2026 10:53:08 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12dVRfNENqZ0VMTWpwNEJ4RGt6azN1VnV4VE01REpROGgyRm1fOThRQ2pmU2dTTUZ2Ry1UTkJxR3BSLXk5SFRsLVM4VkQ?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
