@@ -18068,5 +18068,141 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "issue": 168,
+    "summary": "8 items (6 official), 1 high",
+    "alert": "Check high-impact items.",
+    "items": [
+      {
+        "level": "high",
+        "column": "全球合规",
+        "title": "Amazon’s response to NLRB complaint that Teamsters unlawfully blocked and endangered workers at Amazon facilities",
+        "tags": [
+          "#全球合规",
+          "#About Amazon"
+        ],
+        "what": "Amazon’s response to NLRB complaint that Teamsters unlawfully blocked and endangered workers at Amazon facilities The National Labor Relations Board is prosecuting the Teamsters for illegally blocking entrances and exits at 10 Southern California sites; International, regional, and local Teamster leaders repeated",
+        "impact": "涉及合规风险。",
+        "action": "关注后续。",
+        "source": "About Amazon | Mon, 21 Dec 2026 18:39:02 GMT",
+        "link": "https://www.aboutamazon.com/news/workplace/nlrb-complaint-teamsters-blocking-amazon-facilities?utm_source=rss",
+        "origin": "official",
+        "needs_review": true
+      },
+      {
+        "level": "mid",
+        "column": "流量与活动",
+        "title": "How Prime Video and Amazon MGM Studios use AI, from what you watch to how it's made",
+        "tags": [
+          "#流量与活动",
+          "#About Amazon"
+        ],
+        "what": "How Prime Video and Amazon MGM Studios use AI, from what you watch to how it's made Here's how AI makes it easier to find, watch, and enjoy what's on screen, and gives storytellers new tools to bring their ideas to life",
+        "impact": "涉及站内流量。",
+        "action": "关注后续。",
+        "source": "About Amazon | Mon, 21 Dec 2026 14:01:11 GMT",
+        "link": "https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Amazon and Instinct partner to make agentic shopping easier",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "Amazon and Instinct partner to make agentic shopping easier Alexa for Shopping brings relevant items from Amazon’s broad selection of products at everyday low prices with fast delivery to Instinct, helping users find the products that are right for them",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Mon, 21 Dec 2026 13:30:16 GMT",
+        "link": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "How Amazon is preparing for the energy needs of the future",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "How Amazon is preparing for the energy needs of the future Learn how we're supporting the transition to carbon-free energy and powering our business with sustainability in mind",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Mon, 21 Dec 2026 10:00:00 GMT",
+        "link": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Recover Revenue from Christmas Returns",
+        "tags": [
+          "#headline",
+          "#Practical Ecommerce"
+        ],
+        "what": "Recover Revenue from Christmas Returns Applying basic unit economics to returned stock turns a drain into a reliable source of cash. The post Recover Revenue from Christmas Returns appeared first on Practical Ecommerce ",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "Practical Ecommerce | Sun, 20 Dec 2026 14:03:51 +0000",
+        "link": "https://www.practicalecommerce.com/recover-revenue-from-christmas-returns",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "2027“出海”：如何成为全球消费者真正认可的品牌？",
+        "tags": [
+          "#headline",
+          "#白鲸出海"
+        ],
+        "what": "2027“出海”：如何成为全球消费者真正认可的品牌？ 2027“出海”：如何成为全球消费者真正认可的品牌？    白鲸出海",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "白鲸出海 (via Google News) | Sun, 20 Dec 2026 10:53:08 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12dVRfNENqZ0VMTWpwNEJ4RGt6azN1VnV4VE01REpROGgyRm1fOThRQ2pmU2dTTUZ2Ry1UTkJxR3BSLXk5SFRsLVM4VkQ?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "Shopper Location Clouds SEO, AI Answers",
+        "tags": [
+          "#工具与运营",
+          "#Practical Ecommerce"
+        ],
+        "what": "Shopper Location Clouds SEO, AI Answers Spoofing a searcher's location can help identify competitors and local informational sites, but no method exactly replicates personalized results. The post Shopper Location Clouds SEO, AI Answers appe",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "Practical Ecommerce | Mon, 21 Dec 2026 14:36:55 +0000",
+        "link": "https://www.practicalecommerce.com/shopper-location-clouds-seo-ai-answers",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "亚马逊(AMZN.US)打破AI购物“封锁线”！携手初创公司Instinct 首度试水外部AI购物助手_全球市场",
+        "tags": [
+          "#工具与运营",
+          "#证券之星"
+        ],
+        "what": "亚马逊(AMZN.US)打破AI购物“封锁线”！携手初创公司Instinct 首度试水外部AI购物助手_全球市场 亚马逊(AMZN.US)打破AI购物“封锁线”！携手初创公司Instinct 首度试水外部AI购物助手_全球市场    证券之星",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "证券之星 (via Google News) | Mon, 21 Dec 2026 14:28:35 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaemV5NDNTMlRlVkRsaUFWTmcxSGlPRFhXdzhVLVV5QzUzMGh0djd1UDdUOWJEZ3gxZlc2T2pHZXVPeXBXcmdSSndjY21rand2ZDV3Yi1fOGtiS3NHZzBjdG1VRWo?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
