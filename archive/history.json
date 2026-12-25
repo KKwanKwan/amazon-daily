@@ -18460,5 +18460,77 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "issue": 171,
+    "summary": "4 items (3 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "6 stats that show how Amazon’s data center investments strengthen the US economy and support communities",
+        "tags": [
+          "#headline",
+          "#About Amazon"
+        ],
+        "what": "6 stats that show how Amazon’s data center investments strengthen the US economy and support communities From jobs and manufacturing to expanding the local tax base, Amazon’s data center investments are delivering tangible economic benefits to communities across the U.S",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "About Amazon | Wed, 23 Dec 2026 17:11:35 GMT",
+        "link": "https://www.aboutamazon.com/news/company-news/amazon-data-center-investment-us-economy?utm_source=rss",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Writing Product Descriptions at Scale",
+        "tags": [
+          "#headline",
+          "#Practical Ecommerce"
+        ],
+        "what": "Writing Product Descriptions at Scale Start with an AI platform and two spreadsheets, one containing shoppers' questions and the other suppliers' specs. The post Writing Product Descriptions at Scale appeared first on Practical Ecommerce ",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "Practical Ecommerce | Thu, 24 Dec 2026 14:27:49 +0000",
+        "link": "https://www.practicalecommerce.com/writing-product-descriptions-at-scale",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "NYC Act Could Change Ecommerce Delivery",
+        "tags": [
+          "#headline",
+          "#Practical Ecommerce"
+        ],
+        "what": "NYC Act Could Change Ecommerce Delivery Licensing and contractor rules for last-mile facilities could affect merchants' shipping costs, delivery speed, and carrier options. The post NYC Act Could Change Ecommerce Delivery appeared first on ",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "Practical Ecommerce | Wed, 23 Dec 2026 14:35:05 +0000",
+        "link": "https://www.practicalecommerce.com/nyc-act-could-change-ecommerce-delivery",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "英伟达暴跌，亚马逊、Meta 逆势上涨：AI 牛市开始分家了？｜长桥证券",
+        "tags": [
+          "#工具与运营",
+          "#Longbridge"
+        ],
+        "what": "英伟达暴跌，亚马逊、Meta 逆势上涨：AI 牛市开始分家了？｜长桥证券 英伟达暴跌，亚马逊、Meta 逆势上涨：AI 牛市开始分家了？｜长桥证券    Longbridge",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "Longbridge (via Google News) | Wed, 23 Dec 2026 07:56:45 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fejVqUnpHNnZmYlJEM1NpdTdzaGg0ajdKMnVxdll2SkpNdWx2WXp1OThqSlprcHdYNVRHN3pVYlN6eEhSN1BxVmhrYjJfYTZ1a0dWUk9Qdw?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
