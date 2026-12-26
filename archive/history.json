@@ -18532,5 +18532,61 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "issue": 172,
+    "summary": "3 items (1 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "headline",
+        "title": "Writing Product Descriptions at Scale",
+        "tags": [
+          "#headline",
+          "#Practical Ecommerce"
+        ],
+        "what": "Writing Product Descriptions at Scale Start with an AI platform and two spreadsheets, one containing shoppers' questions and the other suppliers' specs. The post Writing Product Descriptions at Scale appeared first on Practical Ecommerce ",
+        "impact": "建议关注。",
+        "action": "联系账户经理了解入仓条件。",
+        "source": "Practical Ecommerce | Thu, 24 Dec 2026 14:27:49 +0000",
+        "link": "https://www.practicalecommerce.com/writing-product-descriptions-at-scale",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "全球合规",
+        "title": "Amazon AI儿童玩具预先批准：Seller Central隐私要求",
+        "tags": [
+          "#全球合规",
+          "#全球定制网"
+        ],
+        "what": "Amazon AI儿童玩具预先批准：Seller Central隐私要求 Amazon AI儿童玩具预先批准：Seller Central隐私要求    全球定制网",
+        "impact": "涉及合规风险。",
+        "action": "关注后续。",
+        "source": "全球定制网 (via Google News) | Fri, 25 Dec 2026 06:30:17 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91TV8tQ2Q4N0E1VzQ3R2EyRTc5QXVmcURWajJUTEt4eFBteC05Zkl6V2RGUXc5aklGbkViOHNWVVhBUFhWMThrTXlnM19Fdw?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "物流与供应链",
+        "title": "电商晚报：亚马逊英国站明确欧盟碳关税收费规则费用由平台自动收取- 栏目",
+        "tags": [
+          "#物流与供应链",
+          "#亿邦动力网"
+        ],
+        "what": "电商晚报：亚马逊英国站明确欧盟碳关税收费规则费用由平台自动收取- 栏目 电商晚报：亚马逊英国站明确欧盟碳关税收费规则费用由平台自动收取- 栏目    亿邦动力网",
+        "impact": "涉及跨境物流/关税。",
+        "action": "关注后续。",
+        "source": "亿邦动力网 (via Google News) | Fri, 25 Dec 2026 09:00:01 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaOTVUS3lwLUNzN1VBTmtZMzNTNjg3Mm1OZUtIdms2UW9GbG9pcHJFUUtjekZlZ2tfUWNoVzVWa0FITlZ3LUNZNE14U2RJMmlwcktaczFn?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
