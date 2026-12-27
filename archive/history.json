@@ -18588,5 +18588,61 @@
         "needs_review": false
       }
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "issue": 173,
+    "summary": "3 items (0 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "mid",
+        "column": "政策与费用",
+        "title": "Amazon FBA多件折扣适用美国站个人买家与配送费优惠",
+        "tags": [
+          "#政策与费用",
+          "#全球定制网"
+        ],
+        "what": "Amazon FBA多件折扣适用美国站个人买家与配送费优惠 Amazon FBA多件折扣适用美国站个人买家与配送费优惠    全球定制网",
+        "impact": "涉及平台费用。",
+        "action": "关注后续。",
+        "source": "全球定制网 (via Google News) | Sat, 26 Dec 2026 11:25:23 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ncUdCU2dRcUk1cGhxRnFvVUxjQXJPQUlaZWROYUhQMV9STjlscHEtaVJtYm1EVzBYaWZkaWJKSHFOdVNGMkN2RHdiczk0Zw?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "全球合规",
+        "title": "Amazon AI儿童玩具预先批准：Seller Central隐私要求",
+        "tags": [
+          "#全球合规",
+          "#全球定制网"
+        ],
+        "what": "Amazon AI儿童玩具预先批准：Seller Central隐私要求 Amazon AI儿童玩具预先批准：Seller Central隐私要求    全球定制网",
+        "impact": "涉及合规风险。",
+        "action": "关注后续。",
+        "source": "全球定制网 (via Google News) | Fri, 25 Dec 2026 06:30:17 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91TV8tQ2Q4N0E1VzQ3R2EyRTc5QXVmcURWajJUTEt4eFBteC05Zkl6V2RGUXc5aklGbkViOHNWVVhBUFhWMThrTXlnM19Fdw?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "物流与供应链",
+        "title": "电商晚报：亚马逊英国站明确欧盟碳关税收费规则费用由平台自动收取- 栏目",
+        "tags": [
+          "#物流与供应链",
+          "#亿邦动力网"
+        ],
+        "what": "电商晚报：亚马逊英国站明确欧盟碳关税收费规则费用由平台自动收取- 栏目 电商晚报：亚马逊英国站明确欧盟碳关税收费规则费用由平台自动收取- 栏目    亿邦动力网",
+        "impact": "涉及跨境物流/关税。",
+        "action": "关注后续。",
+        "source": "亿邦动力网 (via Google News) | Fri, 25 Dec 2026 09:00:01 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaOTVUS3lwLUNzN1VBTmtZMzNTNjg3Mm1OZUtIdms2UW9GbG9pcHJFUUtjekZlZ2tfUWNoVzVWa0FITlZ3LUNZNE14U2RJMmlwcktaczFn?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
