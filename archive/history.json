@@ -18651,5 +18651,61 @@
     "summary": "No new items",
     "alert": "",
     "items": []
+  },
+  {
+    "date": "2026-12-29",
+    "issue": 175,
+    "summary": "3 items (1 official), 0 high",
+    "alert": "",
+    "items": [
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "GenAI Search Trends at Year-End 2026",
+        "tags": [
+          "#工具与运营",
+          "#Practical Ecommerce"
+        ],
+        "what": "GenAI Search Trends at Year-End 2026 Generative AI platforms need clicks, and optimizing for genAI and traditional search engines is largely the same. The post GenAI Search Trends at Year-End 2026 appeared first on Practical Ecommerce ",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "Practical Ecommerce | Mon, 28 Dec 2026 14:25:25 +0000",
+        "link": "https://www.practicalecommerce.com/genai-search-trends-at-year-end-2026",
+        "origin": "official",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "亚马逊澳洲站AI儿童玩具上架要求：年龄与审核边界",
+        "tags": [
+          "#工具与运营",
+          "#全球定制网"
+        ],
+        "what": "亚马逊澳洲站AI儿童玩具上架要求：年龄与审核边界 亚马逊澳洲站AI儿童玩具上架要求：年龄与审核边界    全球定制网",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "全球定制网 (via Google News) | Mon, 28 Dec 2026 05:20:11 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jeE9RclUzQkFzcHRYUnU5Z2dQem9idGpZLWw1QnYtY18xSGZCeXRTLURlZXNMTUNVai1DbkxJeUgtNmlybkxEZGlxRVpJUQ?oc=5",
+        "origin": "google",
+        "needs_review": false
+      },
+      {
+        "level": "low",
+        "column": "工具与运营",
+        "title": "亚马逊首开AI外购入口美客多卖家GMV翻倍| 邦小白跨境周报- 跨境电商",
+        "tags": [
+          "#工具与运营",
+          "#亿邦动力网"
+        ],
+        "what": "亚马逊首开AI外购入口美客多卖家GMV翻倍| 邦小白跨境周报- 跨境电商 亚马逊首开AI外购入口美客多卖家GMV翻倍| 邦小白跨境周报- 跨境电商    亿邦动力网",
+        "impact": "涉及运营工具。",
+        "action": "关注后续。",
+        "source": "亿邦动力网 (via Google News) | Mon, 28 Dec 2026 00:43:47 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XN0tDOWV6TjIzZEliN0NGck1Fb0I5NzNRYXRKbVpJaFNvYWM1aEg2QkpFVHVJTmJxSF91dVJfX0NKVlpkRkEwdzRncnkxd0lERE1ra3dR?oc=5",
+        "origin": "google",
+        "needs_review": false
+      }
+    ]
   }
 ]
